@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "text": "Machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. Instead of being explicitly programmed, models improve through experience. It is widely used in prediction, classification, and recommendation systems. Data quality significantly affects model performance."
+  },
+  {
+    "id": 2,
+    "text": "Supervised learning is a machine learning approach where models are trained on labeled data. Each training example includes both input features and target labels. Common tasks include classification and regression. The goal is to learn a mapping function from inputs to outputs."
+  },
+  {
+    "id": 3,
+    "text": "Unsupervised learning works with unlabeled datasets. It discovers hidden patterns or structures in data. Clustering and dimensionality reduction are common unsupervised techniques. This method is useful when labels are unavailable."
+  },
+  {
+    "id": 4,
+    "text": "Reinforcement learning trains an agent by rewarding desired behaviors and penalizing incorrect actions. The agent interacts with an environment to maximize cumulative reward. It is widely applied in robotics and game playing. Exploration and exploitation are key concepts."
+  },
+  {
+    "id": 5,
+    "text": "Regression is a supervised learning task that predicts continuous numerical values. Linear regression models relationships between variables. It is commonly used in forecasting and trend analysis. Performance is often measured using mean squared error."
+  },
+  {
+    "id": 6,
+    "text": "Classification assigns input data into predefined categories. It is a supervised learning technique used in spam detection and medical diagnosis. Logistic regression and decision trees are common classifiers. Accuracy and F1-score are evaluation metrics."
+  },
+  {
+    "id": 7,
+    "text": "Decision trees split data based on feature values to make predictions. They are easy to interpret and visualize. Decision trees can perform both classification and regression tasks. However, they may overfit training data."
+  },
+  {
+    "id": 8,
+    "text": "Random forests are ensemble models built from multiple decision trees. They reduce overfitting by averaging predictions. Each tree is trained on a random subset of data. Random forests improve robustness and accuracy."
+  },
+  {
+    "id": 9,
+    "text": "Support vector machines are supervised learning models used for classification and regression. They find an optimal hyperplane that separates data points. Kernel functions allow nonlinear classification. SVMs are effective in high-dimensional spaces."
+  },
+  {
+    "id": 10,
+    "text": "Neural networks are computational models inspired by the human brain. They consist of interconnected layers of neurons. Neural networks can approximate complex nonlinear relationships. They are fundamental to deep learning."
+  },
+  {
+    "id": 11,
+    "text": "Deep learning uses multi-layer neural networks to learn hierarchical features. It is highly effective for image recognition and speech processing. Deep models require large datasets and computational power. Convolutional neural networks are a popular architecture."
+  },
+  {
+    "id": 12,
+    "text": "Overfitting occurs when a model memorizes training data instead of learning general patterns. It results in poor performance on unseen data. Regularization and cross-validation help prevent overfitting. High variance models are prone to this issue."
+  },
+  {
+    "id": 13,
+    "text": "Underfitting happens when a model is too simple to capture underlying patterns. It performs poorly on both training and testing data. Increasing model complexity may help. Underfitting is associated with high bias."
+  },
+  {
+    "id": 14,
+    "text": "Gradient descent is an optimization algorithm used to minimize loss functions. It updates model parameters iteratively. Learning rate controls the step size of updates. Variants include stochastic and mini-batch gradient descent."
+  },
+  {
+    "id": 15,
+    "text": "Regularization reduces model complexity to prevent overfitting. L1 regularization encourages sparsity in weights. L2 regularization penalizes large parameter values. Regularization improves generalization performance."
+  },
+  {
+    "id": 16,
+    "text": "Cross-validation evaluates model performance using multiple train-test splits. K-fold cross-validation is commonly used. It provides a reliable estimate of generalization. This method reduces evaluation bias."
+  },
+  {
+    "id": 17,
+    "text": "Clustering groups similar data points together. K-means is a popular clustering algorithm. It partitions data into clusters based on distance metrics. Clustering is widely used in customer segmentation."
+  },
+  {
+    "id": 18,
+    "text": "Dimensionality reduction techniques reduce the number of features in a dataset. Principal component analysis is a common method. It helps remove redundancy and noise. Reduced dimensions improve visualization and efficiency."
+  },
+  {
+    "id": 19,
+    "text": "Feature engineering involves selecting and transforming input variables. Good features improve model performance. It includes scaling, encoding, and normalization. Feature selection reduces irrelevant information."
+  },
+  {
+    "id": 20,
+    "text": "Hyperparameter tuning optimizes model configuration settings. Grid search and random search are common techniques. Proper tuning improves model accuracy. Cross-validation is often used during tuning."
+  },
+  {
+    "id": 21,
+    "text": "Natural language processing enables computers to understand text and speech. It uses machine learning techniques for language tasks. Applications include sentiment analysis and chatbots. Word embeddings represent semantic meaning."
+  },
+  {
+    "id": 22,
+    "text": "Computer vision allows machines to interpret visual data. Deep learning models are commonly used for image classification. Object detection identifies items within images. Convolutional networks excel in vision tasks."
+  },
+  {
+    "id": 23,
+    "text": "Time series analysis studies data collected over time. It is used in stock prediction and weather forecasting. Recurrent neural networks handle sequential data. Trends and seasonality are important components."
+  },
+  {
+    "id": 24,
+    "text": "Ensemble learning combines multiple models to improve performance. Boosting and bagging are ensemble techniques. They reduce variance and bias. Ensemble models often outperform single models."
+  },
+  {
+    "id": 25,
+    "text": "Boosting sequentially trains weak learners to correct errors. AdaBoost and gradient boosting are examples. Boosting focuses on difficult samples. It improves predictive accuracy."
+  },
+  {
+    "id": 26,
+    "text": "Bagging trains models independently on random subsets of data. It reduces variance in predictions. Random forest is a bagging method. Bagging improves model stability."
+  },
+  {
+    "id": 27,
+    "text": "Loss functions measure the difference between predicted and actual values. Mean squared error is common in regression. Cross-entropy loss is used in classification. Optimization aims to minimize loss."
+  },
+  {
+    "id": 28,
+    "text": "Activation functions introduce nonlinearity into neural networks. ReLU is widely used in deep learning. Sigmoid and tanh are other examples. Activation functions enable complex pattern learning."
+  },
+  {
+    "id": 29,
+    "text": "Backpropagation trains neural networks by computing gradients. It updates weights using gradient descent. Errors are propagated backward through layers. Backpropagation enables deep learning."
+  },
+  {
+    "id": 30,
+    "text": "Transfer learning reuses knowledge from pre-trained models. It reduces training time and data requirements. Fine-tuning adapts models to new tasks. Transfer learning is common in computer vision."
+  },
+  {
+    "id": 31,
+    "text": "Precision measures the proportion of correct positive predictions. Recall measures the proportion of actual positives identified. F1-score balances precision and recall. These metrics evaluate classification models."
+  },
+  {
+    "id": 32,
+    "text": "Confusion matrix summarizes classification performance. It includes true positives and false negatives. The matrix helps calculate evaluation metrics. It provides insight into model errors."
+  },
+  {
+    "id": 33,
+    "text": "Bias and variance tradeoff describes model complexity balance. High bias leads to underfitting. High variance causes overfitting. Optimal models balance both."
+  },
+  {
+    "id": 34,
+    "text": "Scikit-learn is a popular Python library for machine learning. It provides tools for classification and regression. It includes preprocessing and model evaluation utilities. It is widely used for education and research."
+  },
+  {
+    "id": 35,
+    "text": "TensorFlow is an open-source deep learning framework. It supports neural network training and deployment. TensorFlow is developed by Google. It enables scalable machine learning solutions."
+  },
+  {
+    "id": 36,
+    "text": "PyTorch is a deep learning framework known for flexibility. It is widely used in research. PyTorch supports dynamic computation graphs. It simplifies neural network experimentation."
+  },
+  {
+    "id": 37,
+    "text": "Data preprocessing cleans and transforms raw data. It includes handling missing values. Normalization scales features appropriately. Proper preprocessing improves model performance."
+  },
+  {
+    "id": 38,
+    "text": "Outliers are extreme values that differ from other observations. They can distort model training. Detection methods include statistical tests. Removing outliers improves robustness."
+  },
+  {
+    "id": 39,
+    "text": "Model deployment integrates trained models into production systems. APIs allow real-time predictions. Monitoring ensures consistent performance. Deployment bridges research and application."
+  },
+  {
+    "id": 40,
+    "text": "Explainable AI improves transparency of machine learning models. SHAP and LIME are interpretation techniques. They explain individual predictions. Explainability builds trust in AI systems."
+  },
+  {
+    "id": 41,
+    "text": "Recommender systems suggest items based on user preferences. Collaborative filtering analyzes user interactions. Content-based filtering uses item features. Hybrid recommenders combine both methods."
+  },
+  {
+    "id": 42,
+    "text": "Anomaly detection identifies unusual data patterns. It is used in fraud detection. Isolation forest is a common algorithm. Anomaly detection improves security systems."
+  },
+  {
+    "id": 43,
+    "text": "Semi-supervised learning uses both labeled and unlabeled data. It reduces labeling costs. It improves performance when data is scarce. This method bridges supervised and unsupervised learning."
+  },
+  {
+    "id": 44,
+    "text": "Online learning updates models incrementally as new data arrives. It is useful for streaming data. Models adapt continuously. Online learning supports real-time systems."
+  },
+  {
+    "id": 45,
+    "text": "Recurrent neural networks process sequential data. They maintain hidden states. RNNs are used in language modeling. Long short-term memory networks address vanishing gradients."
+  },
+  {
+    "id": 46,
+    "text": "Convolutional neural networks extract spatial features from images. They use convolution and pooling layers. CNNs dominate image recognition tasks. They are widely applied in computer vision."
+  },
+  {
+    "id": 47,
+    "text": "Transformers use attention mechanisms to process sequences. They outperform traditional RNNs in NLP tasks. Self-attention captures long-range dependencies. Transformers power modern language models."
+  },
+  {
+    "id": 48,
+    "text": "Data augmentation increases dataset size artificially. It applies transformations to existing data. Augmentation improves model generalization. It is common in image processing."
+  },
+  {
+    "id": 49,
+    "text": "ROC curves evaluate binary classifiers. They plot true positive rate against false positive rate. Area under the curve measures performance. Higher AUC indicates better classification."
+  },
+  {
+    "id": 50,
+    "text": "Autoencoders are neural networks used for representation learning. They compress input data into latent space. Autoencoders are used in anomaly detection. They learn efficient encodings."
+  }
+]

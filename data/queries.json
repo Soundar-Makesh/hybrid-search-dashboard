@@ -1,0 +1,22 @@
+[
+  { "id": 1, "text": "Define machine learning and explain its purpose." },
+  { "id": 2, "text": "How does supervised learning differ from unsupervised learning?" },
+  { "id": 3, "text": "Which algorithm is used for grouping similar data points?" },
+  { "id": 4, "text": "Explain how reward based training works in AI systems." },
+  { "id": 5, "text": "What method predicts continuous numerical outcomes?" },
+  { "id": 6, "text": "Which models are commonly used for spam detection?" },
+  { "id": 7, "text": "Why do decision trees sometimes overfit training data?" },
+  { "id": 8, "text": "How does combining multiple trees improve prediction accuracy?" },
+  { "id": 9, "text": "What technique reduces the number of features while preserving information?" },
+  { "id": 10, "text": "Explain the bias variance tradeoff in model performance." },
+  { "id": 11, "text": "How do neural networks learn complex nonlinear patterns?" },
+  { "id": 12, "text": "Which optimization algorithm updates parameters using gradients?" },
+  { "id": 13, "text": "What problem occurs when a model memorizes the training dataset?" },
+  { "id": 14, "text": "How can we evaluate classification models beyond simple accuracy?" },
+  { "id": 15, "text": "Which deep learning architecture is dominant in image recognition?" },
+  { "id": 16, "text": "What method allows reusing pretrained models for new tasks?" },
+  { "id": 17, "text": "How do attention mechanisms improve sequence modeling?" },
+  { "id": 18, "text": "Which techniques help prevent models from becoming too complex?" },
+  { "id": 19, "text": "What approach identifies rare or unusual patterns in data?" },
+  { "id": 20, "text": "How are models integrated into real world production systems?" }
+]
